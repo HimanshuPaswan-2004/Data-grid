@@ -109,7 +109,9 @@ describe('DataGrid', () => {
     await user.keyboard('Alice Updated{Enter}');
 
     expect(onDataChange).toHaveBeenCalledTimes(1);
-    const newData = onDataChange.mock.calls[0][0];
+    const firstCallArgs = onDataChange.mock.calls[0];
+    expect(firstCallArgs).toBeDefined(); // Ensure the call happened
+    const newData = firstCallArgs[0];
     expect(newData[0].name).toBe('Alice Updated');
   });
 
