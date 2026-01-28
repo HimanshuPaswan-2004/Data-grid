@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Design tokens */
+  --grid-border: 229 231 235;
+  --grid-header-bg: 249 250 251;
+  --grid-pinned-bg: 243 244 246;
+  --grid-error: 220 38 38;
+  --grid-focus-ring: 59 130 246;
+  --grid-cell-px: 0.75rem;
+  --grid-cell-py: 0.5rem;
+  --grid-row-height: 36px;
+  --grid-header-height: 40px;
+}
